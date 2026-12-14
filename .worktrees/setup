@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+
+mise trust --quiet mise.toml
+mise install
